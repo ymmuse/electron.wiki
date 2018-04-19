@@ -3,6 +3,12 @@
 $ git clone -b dev-ymmuse https://github.com/ymmuse/electron.git
 $ cd electron
 ```
+获取源码后首先执行下面脚本初始化相关配置：
+```shell
+$ ./script/bootstrap.py -d -v --build_release_libcc
+```
+> 上面执行的命令大概需要4个小时左右才能完成。
+
 
 # Electron编译
 
