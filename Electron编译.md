@@ -8,7 +8,7 @@ $ cd electron
 ```shell
 $ ./script/bootstrap.py -v --build_release_libcc
 ```
-> 上面执行的命令大概需要4个小时左右才能完成。
+> 上面命令会执行较长时间（网速）。
 
 ```shell
 $ ./script/build.py -v
